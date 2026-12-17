@@ -35,16 +35,36 @@
       "🧮云计算/应用" : 5,
       "🪨工业金属" : 10
     },
+    "quoteChannelSettings" : {
+      "domestic" : {
+        "fallback" : "sina",
+        "methods" : [
+          "同花顺",
+          "新浪",
+          "加权"
+        ],
+        "primary" : "ths"
+      },
+      "qdii" : {
+        "fallback" : "sina",
+        "methods" : [
+          "拟合",
+          "加权",
+          "新浪"
+        ],
+        "primary" : "holding"
+      }
+    },
     "quoteDisplayMode" : "latestTradingDay",
     "selectedDataSource" : "ths",
     "sortField" : "rate",
     "sortOrder" : "desc",
     "thresholdConfig" : {
       "enabledWeekdays" : [
-        5,
-        6,
-        2,
         3,
+        6,
+        5,
+        2,
         4
       ],
       "endTime" : "2026-04-12T07:00:00Z",
@@ -55,8 +75,8 @@
       "startTime" : "2026-04-12T02:30:00Z",
       "threshold" : 2
     },
-    "totalInvestedAmount" : 994000
+    "totalInvestedAmount" : 1005000
   },
   "module" : "wealth",
-  "updatedAt" : "2026-11-20T14:39:33Z"
+  "updatedAt" : "2026-12-17T05:19:44Z"
 }
