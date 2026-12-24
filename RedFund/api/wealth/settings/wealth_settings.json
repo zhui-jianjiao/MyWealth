@@ -61,11 +61,11 @@
     "sortOrder" : "desc",
     "thresholdConfig" : {
       "enabledWeekdays" : [
-        5,
-        3,
-        2,
         4,
-        6
+        3,
+        6,
+        5,
+        2
       ],
       "endTime" : "2026-04-12T07:00:00Z",
       "holdingRiskConsecutiveTradingDays" : 3,
@@ -78,5 +78,5 @@
     "totalInvestedAmount" : 1023000
   },
   "module" : "wealth",
-  "updatedAt" : "2026-12-23T15:37:36Z"
+  "updatedAt" : "2026-12-24T01:19:17Z"
 }
