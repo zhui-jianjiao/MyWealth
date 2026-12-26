@@ -1,1 +1,22 @@
-{"api":"what_doing_status","data":{"recordsByAccountID":{"RF-8AA44331":{"accountID":"RF-8AA44331","accountName":"超级加倍","batteryLevel":65,"batteryState":"未充电","createdAt":"2026-12-26T04:05:33Z","id":"70FB264E-6928-4811-9C1D-51D871E7F9EE","latitude":31.138345980051437,"locationAccuracy":8.7386396187953999,"locationName":"上海市 · 闵行区 · 江南星城叠翠江南(东门)","longitude":121.38183836191564}},"updatedAt":"2026-12-26T04:05:33Z"},"module":"time","updatedAt":"2026-12-26T04:05:33Z"}
+{
+  "api" : "what_doing_status",
+  "data" : {
+    "recordsByAccountID" : {
+      "RF-8AA44331" : {
+        "accountID" : "RF-8AA44331",
+        "accountName" : "超级加倍",
+        "batteryLevel" : 65,
+        "batteryState" : "未充电",
+        "createdAt" : "2026-12-26T04:08:23Z",
+        "id" : "70FB264E-6928-4811-9C1D-51D871E7F9EE",
+        "latitude" : 31.138345949360517,
+        "locationAccuracy" : 14.795014,
+        "locationName" : "上海市 · 闵行区 · 江南星城叠翠江南(东门)",
+        "longitude" : 121.38183840201397
+      }
+    },
+    "updatedAt" : "2026-12-26T04:08:23Z"
+  },
+  "module" : "time",
+  "updatedAt" : "2026-12-26T04:08:23Z"
+}
