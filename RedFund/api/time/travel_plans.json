@@ -3,6 +3,205 @@
   "data" : {
     "plans" : [
       {
+        "arrivalHubID" : "CC4DC358-4716-4B49-8973-48842BC791A9",
+        "budget" : "comfort",
+        "createdAt" : "2026-12-28T06:12:56Z",
+        "days" : [
+          {
+            "date" : "2025-12-31T16:00:00Z",
+            "dayIndex" : 0,
+            "stops" : [
+              {
+                "arrivalMinute" : 540,
+                "id" : "6C31CBE5-8DD4-4B73-B536-869AA27E9FFA",
+                "place" : {
+                  "address" : "No.1, Minzhu Road, Xiangshan, Guilin, Guangxi Zhuangzu Zizhiqu China",
+                  "id" : "ED5BCC3B-552F-4913-9CD5-C46CA65B3242",
+                  "kind" : "attraction",
+                  "latitude" : 25.267579,
+                  "longitude" : 110.296573,
+                  "name" : "Xiangbishan Scenic Area",
+                  "website" : "http://www.glxbs.com"
+                },
+                "stayMinutes" : 100
+              },
+              {
+                "arrivalMinute" : 670,
+                "id" : "48302B25-BECB-428B-93BF-E3F427F32794",
+                "place" : {
+                  "address" : "Shanhu North Road, Xiufeng, Guilin, Guangxi Zhuangzu Zizhiqu China",
+                  "id" : "92931DF1-9B33-4F69-BCA8-E905F43EEC22",
+                  "kind" : "attraction",
+                  "latitude" : 25.27269,
+                  "longitude" : 110.295526,
+                  "name" : "Guilin Two Rivers & Four Lakes Scenic Area",
+                  "phoneNumber" : "+86 (773) 282 2666",
+                  "website" : "http://www.glljsh.com"
+                },
+                "stayMinutes" : 100
+              },
+              {
+                "arrivalMinute" : 800,
+                "id" : "FB90CB97-7A25-47FB-9A34-296E800BA473",
+                "place" : {
+                  "address" : "Xiufeng Residential District Jiefang East Road No.18, Xiufeng, Guilin, Guangxi Zhuangzu Zizhiqu China",
+                  "id" : "80CA0938-A70E-4F90-B571-8DE5E18034DF",
+                  "kind" : "attraction",
+                  "latitude" : 25.278717,
+                  "longitude" : 110.299731,
+                  "name" : "East West Alley",
+                  "phoneNumber" : "+86 (773) 288 6666"
+                },
+                "stayMinutes" : 100
+              }
+            ],
+            "title" : "East West Alley及周边"
+          },
+          {
+            "date" : "2026-01-01T16:00:00Z",
+            "dayIndex" : 1,
+            "stops" : [
+              {
+                "arrivalMinute" : 540,
+                "id" : "BD790C98-D872-4ACE-82ED-576FD55D29F0",
+                "place" : {
+                  "address" : "No.117, West Street, Yangshuo, Guilin, Guangxi Zhuangzu Zizhiqu China",
+                  "id" : "9E2B6241-3C1B-41B2-A567-F03B8F54E477",
+                  "kind" : "attraction",
+                  "latitude" : 24.773869,
+                  "longitude" : 110.493986,
+                  "name" : "Yangshuo West Street",
+                  "phoneNumber" : "+86 (773) 881 0682"
+                },
+                "stayMinutes" : 100
+              },
+              {
+                "arrivalMinute" : 670,
+                "id" : "1AD8EF2D-91E3-4974-8AE1-0ED7E3585835",
+                "place" : {
+                  "address" : "Lijiang River Scenic Area Chinatown Wharf Office Northwest Side, Yangshuo, Guilin, Guangxi Zhuangzu Zizhiqu China",
+                  "id" : "A8C33163-2705-4A32-8967-2D9575DAEB0D",
+                  "kind" : "attraction",
+                  "latitude" : 24.768876,
+                  "longitude" : 110.498718,
+                  "name" : "Yangshuo Lijiang Zhufa",
+                  "phoneNumber" : "+86 (773) 677 9995"
+                },
+                "stayMinutes" : 100
+              },
+              {
+                "arrivalMinute" : 800,
+                "id" : "9B6142AA-B4AF-4CED-8F6B-32A15EC6699C",
+                "place" : {
+                  "address" : "Kangzhan Road No.219, Yangshuo, Guilin, Guangxi Zhuangzu Zizhiqu China",
+                  "id" : "5CF32F6A-01AE-46D3-8DD0-E0CD9C4BA815",
+                  "kind" : "attraction",
+                  "latitude" : 24.749369,
+                  "longitude" : 110.476517,
+                  "name" : "Shili Gallery",
+                  "phoneNumber" : "400 988 0193"
+                },
+                "stayMinutes" : 100
+              }
+            ],
+            "title" : "Shili Gallery及周边"
+          },
+          {
+            "date" : "2026-01-02T16:00:00Z",
+            "dayIndex" : 2,
+            "stops" : [
+              {
+                "arrivalMinute" : 540,
+                "id" : "B6C23407-E4D3-493D-9870-65AB94518355",
+                "place" : {
+                  "address" : "Chengzhong Residential District Zhongshan East Road No.77 Xingguang Hotel 6 Loujin, Chengzhong, Liuzhou, Guangxi Zhuangzu Zizhiqu China",
+                  "id" : "362BF786-F51E-4A8A-81FA-898D99A14979",
+                  "kind" : "attraction",
+                  "latitude" : 24.310166,
+                  "longitude" : 109.413047,
+                  "name" : "Wuxing Commercial Pedestrian Street",
+                  "phoneNumber" : "+86 (772) 203 0198"
+                },
+                "stayMinutes" : 100
+              },
+              {
+                "arrivalMinute" : 670,
+                "id" : "C4C533B1-4341-4044-84C2-D1E032AC4367",
+                "place" : {
+                  "address" : "Panlong Road No.9, Yufeng, Liuzhou, Guangxi Zhuangzu Zizhiqu China",
+                  "id" : "0872CDD9-E990-4465-B5F4-AEAFEFC5FA5D",
+                  "kind" : "attraction",
+                  "latitude" : 24.315431,
+                  "longitude" : 109.427762,
+                  "name" : "Yaobu Ancient Town",
+                  "phoneNumber" : "+86 (772) 262 1111"
+                },
+                "stayMinutes" : 100
+              },
+              {
+                "arrivalMinute" : 800,
+                "id" : "813B6FF3-6503-4CC3-A1B1-3D5FAC22F114",
+                "place" : {
+                  "address" : "Fuzi Road No.8, Yufeng, Liuzhou, Guangxi Zhuangzu Zizhiqu China",
+                  "id" : "0A1F57FE-4B5C-45F3-9977-2B8624BC47E9",
+                  "kind" : "attraction",
+                  "latitude" : 24.308558,
+                  "longitude" : 109.422541,
+                  "name" : "Liuzhou Confucius Temple",
+                  "phoneNumber" : "+86 (772) 330 1698"
+                },
+                "stayMinutes" : 100
+              }
+            ],
+            "title" : "Liuzhou Confucius Temple及周边"
+          }
+        ],
+        "departureHubID" : "CC4DC358-4716-4B49-8973-48842BC791A9",
+        "destination" : "桂林、柳州",
+        "destinationCenter" : {
+          "address" : "Guangxi Zhuangzu Zizhiqu China",
+          "id" : "D8DC8B17-634E-4A3D-8C6A-52082C255FB9",
+          "kind" : "custom",
+          "latitude" : 24.326442,
+          "longitude" : 109.428071,
+          "name" : "Liuzhou"
+        },
+        "foodRecommendations" : [
+
+        ],
+        "id" : "B27E4592-A7A8-4B1D-AAC6-C22BD4C34513",
+        "intercityTransports" : [
+          "highSpeedRail"
+        ],
+        "lodgings" : [
+
+        ],
+        "origin" : {
+          "address" : "China",
+          "id" : "871E2476-3C9C-41AE-9626-BE38623C6363",
+          "kind" : "custom",
+          "latitude" : 31.230525,
+          "longitude" : 121.473667,
+          "name" : "Shanghai"
+        },
+        "pace" : "balanced",
+        "startDate" : "2025-12-31T16:00:00Z",
+        "transport" : "mixed",
+        "transportHubs" : [
+          {
+            "address" : "No.6, Nanzhan Road, Liunan, Liuzhou, Guangxi Zhuangzu Zizhiqu China",
+            "id" : "CC4DC358-4716-4B49-8973-48842BC791A9",
+            "kind" : "transport",
+            "latitude" : 24.308107,
+            "longitude" : 109.388016,
+            "name" : "Liuzhou Railway Station",
+            "phoneNumber" : "+86 (772) 392 2222"
+          }
+        ],
+        "travelers" : 2,
+        "updatedAt" : "2026-12-28T06:13:04Z"
+      },
+      {
         "arrivalHubID" : "39BBCF14-74EC-4336-B22E-D701048FC711",
         "budget" : "comfort",
         "createdAt" : "2026-09-08T16:34:41Z",
@@ -219,5 +418,5 @@
     ]
   },
   "module" : "time",
-  "updatedAt" : "2026-09-13T13:23:32Z"
+  "updatedAt" : "2026-12-28T06:23:37Z"
 }
