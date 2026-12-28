@@ -58,13 +58,13 @@
     "quoteDisplayMode" : "latestTradingDay",
     "selectedDataSource" : "ths",
     "sortField" : "rate",
-    "sortOrder" : "desc",
+    "sortOrder" : "asc",
     "thresholdConfig" : {
       "enabledWeekdays" : [
-        3,
-        2,
-        5,
         6,
+        3,
+        5,
+        2,
         4
       ],
       "endTime" : "2026-04-12T07:00:00Z",
@@ -78,5 +78,5 @@
     "totalInvestedAmount" : 1023000
   },
   "module" : "wealth",
-  "updatedAt" : "2026-12-28T02:34:16Z"
+  "updatedAt" : "2026-12-28T03:09:48Z"
 }
