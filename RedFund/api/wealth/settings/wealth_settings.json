@@ -62,10 +62,10 @@
     "thresholdConfig" : {
       "enabledWeekdays" : [
         6,
-        5,
+        3,
         2,
-        4,
-        3
+        5,
+        4
       ],
       "endTime" : "2026-04-12T07:00:00Z",
       "holdingRiskConsecutiveTradingDays" : 3,
@@ -78,5 +78,5 @@
     "totalInvestedAmount" : 1023000
   },
   "module" : "wealth",
-  "updatedAt" : "2026-12-28T05:54:45Z"
+  "updatedAt" : "2026-12-28T06:09:10Z"
 }
