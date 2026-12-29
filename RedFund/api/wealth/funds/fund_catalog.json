@@ -30,7 +30,7 @@
             "rate" : "0.00%"
           }
         ],
-        "sharpeRatio" : 0.0374378490097693
+        "sharpeRatio" : 0.0686503326433978
       },
       {
         "custodyFee" : "0.10%",
@@ -64,7 +64,7 @@
             "rate" : "0.00%"
           }
         ],
-        "sharpeRatio" : -0.3900116572070324
+        "sharpeRatio" : -0.20265937211116086
       },
       {
         "custodyFee" : "0.05%",
@@ -94,7 +94,7 @@
             "rate" : "0.00%"
           }
         ],
-        "sharpeRatio" : -0.3768754142627697
+        "sharpeRatio" : -0.3323464317649434
       },
       {
         "custodyFee" : "0.10%",
@@ -132,7 +132,7 @@
             "rate" : "0.00%"
           }
         ],
-        "sharpeRatio" : 0.3977144414100871
+        "sharpeRatio" : 0.45052998408386746
       },
       {
         "custodyFee" : "0.10%",
@@ -166,7 +166,7 @@
             "rate" : "0.00%"
           }
         ],
-        "sharpeRatio" : 0.378399115475974
+        "sharpeRatio" : 0.43038217262996986
       },
       {
         "custodyFee" : "0.10%",
@@ -196,7 +196,7 @@
             "rate" : "0.00%"
           }
         ],
-        "sharpeRatio" : -0.5280569618484354
+        "sharpeRatio" : -0.48576589792421837
       },
       {
         "custodyFee" : "0.20%",
@@ -230,7 +230,7 @@
             "rate" : "0.00%"
           }
         ],
-        "sharpeRatio" : 0.1332703990231521
+        "sharpeRatio" : 0.1241036738063385
       },
       {
         "custodyFee" : "0.15%",
@@ -264,7 +264,7 @@
             "rate" : "0.00%"
           }
         ],
-        "sharpeRatio" : -0.15229014763046447
+        "sharpeRatio" : -0.16257717804764044
       },
       {
         "custodyFee" : "0.15%",
@@ -294,7 +294,98 @@
             "rate" : "0.00%"
           }
         ],
-        "sharpeRatio" : -0.1685706712165152
+        "sharpeRatio" : -0.17851379330422323
+      },
+      {
+        "custodyFee" : "0.15%",
+        "dataSource" : "持仓估算",
+        "establishedDate" : "2023-09-05",
+        "fundCompany" : "博时基金",
+        "fundManager" : "王祥",
+        "fundScale" : "1.79亿",
+        "fundType" : "指数型-海外股票",
+        "fundcode" : "018853",
+        "managementFee" : "0.80%",
+        "managerStartDate" : "2023-09-05",
+        "minimumPurchaseAmount" : "10",
+        "name" : "博时标普石油天然气勘探及生产精选行业指数发起(QDII)C人民币",
+        "purchaseStatus" : "限大额",
+        "riskLevel" : "4",
+        "salesFee" : "0.00%",
+        "sellFee" : "0.00%-1.50%",
+        "sellFeeTiers" : [
+          {
+            "holdingPeriod" : "小于7天",
+            "rate" : "1.50%"
+          },
+          {
+            "holdingPeriod" : "大于等于7天",
+            "rate" : "0.00%"
+          }
+        ],
+        "sharpeRatio" : 0.7155232084094729
+      },
+      {
+        "custodyFee" : "0.15%",
+        "dataSource" : "新浪财经",
+        "establishedDate" : "2023-09-01",
+        "fundCompany" : "摩根基金(中国)",
+        "fundManager" : "张军",
+        "fundScale" : "19.88亿",
+        "fundType" : "指数型-海外股票",
+        "fundcode" : "019305",
+        "managementFee" : "0.50%",
+        "managerStartDate" : "2023-09-01",
+        "minimumPurchaseAmount" : "10",
+        "name" : "摩根标普500指数(QDII)人民币C",
+        "purchaseStatus" : "暂停申购",
+        "riskLevel" : "4",
+        "salesFee" : "0.00%",
+        "sellFee" : "0.00%-1.50%",
+        "sellFeeTiers" : [
+          {
+            "holdingPeriod" : "小于7天",
+            "rate" : "1.50%"
+          },
+          {
+            "holdingPeriod" : "大于等于7天",
+            "rate" : "0.00%"
+          }
+        ],
+        "sharpeRatio" : 0.21792766079999573
+      },
+      {
+        "custodyFee" : "0.20%",
+        "dataSource" : "持仓估算",
+        "establishedDate" : "2023-09-22",
+        "fundCompany" : "摩根基金(中国)",
+        "fundManager" : "张军",
+        "fundScale" : "2.43亿",
+        "fundType" : "QDII-混合偏股",
+        "fundcode" : "019578",
+        "managementFee" : "1.20%",
+        "managerStartDate" : "2023-09-22",
+        "minimumPurchaseAmount" : "10",
+        "name" : "摩根全球天然资源混合(QDII)C",
+        "purchaseStatus" : "限大额",
+        "riskLevel" : "4",
+        "salesFee" : "0.00%",
+        "sellFee" : "0.00%-1.50%",
+        "sellFeeTiers" : [
+          {
+            "holdingPeriod" : "小于7天",
+            "rate" : "1.50%"
+          },
+          {
+            "holdingPeriod" : "大于等于7天，小于30天",
+            "rate" : "0.50%"
+          },
+          {
+            "holdingPeriod" : "大于等于30天",
+            "rate" : "0.00%"
+          }
+        ],
+        "sharpeRatio" : 0.3881674578509065
       },
       {
         "custodyFee" : "0.20%",
@@ -328,6 +419,36 @@
           }
         ],
         "sharpeRatio" : 0.048435662283029784
+      },
+      {
+        "custodyFee" : "0.10%",
+        "dataSource" : "同花顺",
+        "establishedDate" : "2023-09-26",
+        "fundCompany" : "国泰基金",
+        "fundManager" : "朱碧莹",
+        "fundScale" : "23.62亿",
+        "fundType" : "指数型-股票",
+        "fundcode" : "019633",
+        "managementFee" : "0.50%",
+        "managerStartDate" : "2024-11-08",
+        "minimumPurchaseAmount" : "10",
+        "name" : "国泰半导体设备ETF联接C",
+        "purchaseStatus" : "开放申购",
+        "riskLevel" : "4",
+        "salesFee" : "0.00%",
+        "sectorName" : "半导体|材料",
+        "sellFee" : "0.00%-1.50%",
+        "sellFeeTiers" : [
+          {
+            "holdingPeriod" : "小于7天",
+            "rate" : "1.50%"
+          },
+          {
+            "holdingPeriod" : "大于等于7天",
+            "rate" : "0.00%"
+          }
+        ],
+        "sharpeRatio" : 0.7594001859344709
       },
       {
         "custodyFee" : "0.20%",
@@ -364,127 +485,6 @@
       },
       {
         "custodyFee" : "0.20%",
-        "dataSource" : "持仓估算",
-        "establishedDate" : "2023-09-22",
-        "fundCompany" : "摩根基金(中国)",
-        "fundManager" : "张军",
-        "fundScale" : "2.43亿",
-        "fundType" : "QDII-混合偏股",
-        "fundcode" : "019578",
-        "managementFee" : "1.20%",
-        "managerStartDate" : "2023-09-22",
-        "minimumPurchaseAmount" : "10",
-        "name" : "摩根全球天然资源混合(QDII)C",
-        "purchaseStatus" : "限大额",
-        "riskLevel" : "4",
-        "salesFee" : "0.00%",
-        "sellFee" : "0.00%-1.50%",
-        "sellFeeTiers" : [
-          {
-            "holdingPeriod" : "小于7天",
-            "rate" : "1.50%"
-          },
-          {
-            "holdingPeriod" : "大于等于7天，小于30天",
-            "rate" : "0.50%"
-          },
-          {
-            "holdingPeriod" : "大于等于30天",
-            "rate" : "0.00%"
-          }
-        ],
-        "sharpeRatio" : 0.3881674578509065
-      },
-      {
-        "custodyFee" : "0.10%",
-        "dataSource" : "同花顺",
-        "establishedDate" : "2023-09-26",
-        "fundCompany" : "国泰基金",
-        "fundManager" : "朱碧莹",
-        "fundScale" : "23.62亿",
-        "fundType" : "指数型-股票",
-        "fundcode" : "019633",
-        "managementFee" : "0.50%",
-        "managerStartDate" : "2024-11-08",
-        "minimumPurchaseAmount" : "10",
-        "name" : "国泰半导体设备ETF联接C",
-        "purchaseStatus" : "开放申购",
-        "riskLevel" : "4",
-        "salesFee" : "0.00%",
-        "sectorName" : "半导体|材料",
-        "sellFee" : "0.00%-1.50%",
-        "sellFeeTiers" : [
-          {
-            "holdingPeriod" : "小于7天",
-            "rate" : "1.50%"
-          },
-          {
-            "holdingPeriod" : "大于等于7天",
-            "rate" : "0.00%"
-          }
-        ],
-        "sharpeRatio" : 0.867461695771735
-      },
-      {
-        "custodyFee" : "0.15%",
-        "dataSource" : "持仓估算",
-        "establishedDate" : "2023-09-05",
-        "fundCompany" : "博时基金",
-        "fundManager" : "王祥",
-        "fundScale" : "1.79亿",
-        "fundType" : "指数型-海外股票",
-        "fundcode" : "018853",
-        "managementFee" : "0.80%",
-        "managerStartDate" : "2023-09-05",
-        "minimumPurchaseAmount" : "10",
-        "name" : "博时标普石油天然气勘探及生产精选行业指数发起(QDII)C人民币",
-        "purchaseStatus" : "限大额",
-        "riskLevel" : "4",
-        "salesFee" : "0.00%",
-        "sellFee" : "0.00%-1.50%",
-        "sellFeeTiers" : [
-          {
-            "holdingPeriod" : "小于7天",
-            "rate" : "1.50%"
-          },
-          {
-            "holdingPeriod" : "大于等于7天",
-            "rate" : "0.00%"
-          }
-        ],
-        "sharpeRatio" : 0.7155232084094729
-      },
-      {
-        "custodyFee" : "0.15%",
-        "dataSource" : "持仓估算",
-        "establishedDate" : "2023-09-01",
-        "fundCompany" : "摩根基金(中国)",
-        "fundManager" : "张军",
-        "fundScale" : "19.88亿",
-        "fundType" : "指数型-海外股票",
-        "fundcode" : "019305",
-        "managementFee" : "0.50%",
-        "managerStartDate" : "2023-09-01",
-        "minimumPurchaseAmount" : "10",
-        "name" : "摩根标普500指数(QDII)人民币C",
-        "purchaseStatus" : "暂停申购",
-        "riskLevel" : "4",
-        "salesFee" : "0.00%",
-        "sellFee" : "0.00%-1.50%",
-        "sellFeeTiers" : [
-          {
-            "holdingPeriod" : "小于7天",
-            "rate" : "1.50%"
-          },
-          {
-            "holdingPeriod" : "大于等于7天",
-            "rate" : "0.00%"
-          }
-        ],
-        "sharpeRatio" : 0.21792766079999573
-      },
-      {
-        "custodyFee" : "0.20%",
         "dataSource" : "同花顺",
         "establishedDate" : "2021-05-18",
         "fundCompany" : "招商基金",
@@ -511,7 +511,7 @@
             "rate" : "0.00%"
           }
         ],
-        "sharpeRatio" : -0.5926022071666073
+        "sharpeRatio" : -0.6415073718396237
       },
       {
         "custodyFee" : "0.10%",
@@ -542,72 +542,6 @@
           }
         ],
         "sharpeRatio" : -0.43956439693541066
-      },
-      {
-        "custodyFee" : "0.20%",
-        "dataSource" : "持仓估算",
-        "establishedDate" : "2023-02-09",
-        "fundCompany" : "嘉实基金",
-        "fundManager" : "陈俊杰",
-        "fundScale" : "38.65亿",
-        "fundType" : "QDII-普通股票",
-        "fundcode" : "017731",
-        "managementFee" : "1.20%",
-        "managerStartDate" : "2026-02-06",
-        "minimumPurchaseAmount" : "10",
-        "name" : "嘉实全球产业升级股票发起式(QDII)C",
-        "purchaseStatus" : "限大额",
-        "riskLevel" : "4",
-        "salesFee" : "0.00%",
-        "sellFee" : "0.00%-1.50%",
-        "sellFeeTiers" : [
-          {
-            "holdingPeriod" : "小于7天",
-            "rate" : "1.50%"
-          },
-          {
-            "holdingPeriod" : "大于等于7天，小于30天",
-            "rate" : "0.50%"
-          },
-          {
-            "holdingPeriod" : "大于等于30天",
-            "rate" : "0.00%"
-          }
-        ],
-        "sharpeRatio" : 0.5399429544546585
-      },
-      {
-        "custodyFee" : "0.20%",
-        "dataSource" : "持仓估算",
-        "establishedDate" : "2023-03-17",
-        "fundCompany" : "建信基金",
-        "fundManager" : "李博涵,程星烨,房乐",
-        "fundScale" : "83.38亿",
-        "fundType" : "QDII-混合偏股",
-        "fundcode" : "018147",
-        "managementFee" : "1.20%",
-        "managerStartDate" : "2024-06-18",
-        "minimumPurchaseAmount" : "10",
-        "name" : "建信新兴市场混合(QDII)C",
-        "purchaseStatus" : "限大额",
-        "riskLevel" : "4",
-        "salesFee" : "0.00%",
-        "sellFee" : "0.00%-1.50%",
-        "sellFeeTiers" : [
-          {
-            "holdingPeriod" : "小于7天",
-            "rate" : "1.50%"
-          },
-          {
-            "holdingPeriod" : "大于等于7天，小于30天",
-            "rate" : "0.50%"
-          },
-          {
-            "holdingPeriod" : "大于等于30天",
-            "rate" : "0.00%"
-          }
-        ],
-        "sharpeRatio" : 0.48672004203890196
       },
       {
         "custodyFee" : "0.20%",
@@ -642,6 +576,72 @@
           }
         ],
         "sharpeRatio" : -0.545778418064579
+      },
+      {
+        "custodyFee" : "0.10%",
+        "dataSource" : "同花顺",
+        "establishedDate" : "2013-08-22",
+        "fundCompany" : "华安基金",
+        "fundManager" : "许之彦",
+        "fundScale" : "280.82亿",
+        "fundType" : "指数型-其他",
+        "fundcode" : "000217",
+        "managementFee" : "0.50%",
+        "managerStartDate" : "2018-09-28",
+        "minimumPurchaseAmount" : "10",
+        "name" : "华安黄金ETF联接C",
+        "purchaseStatus" : "开放申购",
+        "riskLevel" : "4",
+        "salesFee" : "0.00%",
+        "sellFee" : "0.00%-1.50%",
+        "sellFeeTiers" : [
+          {
+            "holdingPeriod" : "小于7天",
+            "rate" : "1.50%"
+          },
+          {
+            "holdingPeriod" : "大于等于7天，小于30天",
+            "rate" : "0.10%"
+          },
+          {
+            "holdingPeriod" : "大于等于30天",
+            "rate" : "0.00%"
+          }
+        ],
+        "sharpeRatio" : -0.702790174314815
+      },
+      {
+        "custodyFee" : "0.20%",
+        "dataSource" : "持仓估算",
+        "establishedDate" : "2023-02-09",
+        "fundCompany" : "嘉实基金",
+        "fundManager" : "陈俊杰",
+        "fundScale" : "38.65亿",
+        "fundType" : "QDII-普通股票",
+        "fundcode" : "017731",
+        "managementFee" : "1.20%",
+        "managerStartDate" : "2026-02-06",
+        "minimumPurchaseAmount" : "10",
+        "name" : "嘉实全球产业升级股票发起式(QDII)C",
+        "purchaseStatus" : "限大额",
+        "riskLevel" : "4",
+        "salesFee" : "0.00%",
+        "sellFee" : "0.00%-1.50%",
+        "sellFeeTiers" : [
+          {
+            "holdingPeriod" : "小于7天",
+            "rate" : "1.50%"
+          },
+          {
+            "holdingPeriod" : "大于等于7天，小于30天",
+            "rate" : "0.50%"
+          },
+          {
+            "holdingPeriod" : "大于等于30天",
+            "rate" : "0.00%"
+          }
+        ],
+        "sharpeRatio" : 0.5399429544546585
       },
       {
         "custodyFee" : "0.20%",
@@ -710,19 +710,19 @@
         "sharpeRatio" : 0.7983548280438924
       },
       {
-        "custodyFee" : "0.10%",
-        "dataSource" : "同花顺",
-        "establishedDate" : "2013-08-22",
-        "fundCompany" : "华安基金",
-        "fundManager" : "许之彦",
-        "fundScale" : "280.82亿",
-        "fundType" : "指数型-其他",
-        "fundcode" : "000217",
-        "managementFee" : "0.50%",
-        "managerStartDate" : "2018-09-28",
+        "custodyFee" : "0.20%",
+        "dataSource" : "持仓估算",
+        "establishedDate" : "2023-03-17",
+        "fundCompany" : "建信基金",
+        "fundManager" : "李博涵,程星烨,房乐",
+        "fundScale" : "83.38亿",
+        "fundType" : "QDII-混合偏股",
+        "fundcode" : "018147",
+        "managementFee" : "1.20%",
+        "managerStartDate" : "2024-06-18",
         "minimumPurchaseAmount" : "10",
-        "name" : "华安黄金ETF联接C",
-        "purchaseStatus" : "开放申购",
+        "name" : "建信新兴市场混合(QDII)C",
+        "purchaseStatus" : "限大额",
         "riskLevel" : "4",
         "salesFee" : "0.00%",
         "sellFee" : "0.00%-1.50%",
@@ -733,14 +733,14 @@
           },
           {
             "holdingPeriod" : "大于等于7天，小于30天",
-            "rate" : "0.10%"
+            "rate" : "0.50%"
           },
           {
             "holdingPeriod" : "大于等于30天",
             "rate" : "0.00%"
           }
         ],
-        "sharpeRatio" : -0.6025514481780582
+        "sharpeRatio" : 0.48672004203890196
       },
       {
         "custodyFee" : "0.05%",
@@ -770,7 +770,7 @@
             "rate" : "0.00%"
           }
         ],
-        "sharpeRatio" : -0.1902566501963998
+        "sharpeRatio" : -0.17528438839539684
       },
       {
         "custodyFee" : "0.20%",
@@ -896,39 +896,6 @@
       {
         "custodyFee" : "0.20%",
         "dataSource" : "持仓估算",
-        "establishedDate" : "2023-03-02",
-        "fundCompany" : "华宝基金",
-        "fundManager" : "周晶,赵启元",
-        "fundScale" : "67.00亿",
-        "fundType" : "QDII-普通股票",
-        "fundcode" : "017437",
-        "managementFee" : "1.20%",
-        "managerStartDate" : "2024-11-06",
-        "minimumPurchaseAmount" : "10",
-        "name" : "华宝纳斯达克精选股票发起式(QDII)C",
-        "purchaseStatus" : "限大额",
-        "riskLevel" : "4",
-        "salesFee" : "0.00%",
-        "sellFee" : "0.00%-1.50%",
-        "sellFeeTiers" : [
-          {
-            "holdingPeriod" : "小于7天",
-            "rate" : "1.50%"
-          },
-          {
-            "holdingPeriod" : "大于等于7天，小于30天",
-            "rate" : "0.50%"
-          },
-          {
-            "holdingPeriod" : "大于等于30天",
-            "rate" : "0.00%"
-          }
-        ],
-        "sharpeRatio" : -0.17070869235244843
-      },
-      {
-        "custodyFee" : "0.20%",
-        "dataSource" : "持仓估算",
         "establishedDate" : "2024-09-18",
         "fundCompany" : "富国基金",
         "fundManager" : "赵年珅",
@@ -960,6 +927,39 @@
         "sharpeRatio" : 0.21329912754682445
       },
       {
+        "custodyFee" : "0.20%",
+        "dataSource" : "持仓估算",
+        "establishedDate" : "2023-03-02",
+        "fundCompany" : "华宝基金",
+        "fundManager" : "周晶,赵启元",
+        "fundScale" : "67.00亿",
+        "fundType" : "QDII-普通股票",
+        "fundcode" : "017437",
+        "managementFee" : "1.20%",
+        "managerStartDate" : "2024-11-06",
+        "minimumPurchaseAmount" : "10",
+        "name" : "华宝纳斯达克精选股票发起式(QDII)C",
+        "purchaseStatus" : "限大额",
+        "riskLevel" : "4",
+        "salesFee" : "0.00%",
+        "sellFee" : "0.00%-1.50%",
+        "sellFeeTiers" : [
+          {
+            "holdingPeriod" : "小于7天",
+            "rate" : "1.50%"
+          },
+          {
+            "holdingPeriod" : "大于等于7天，小于30天",
+            "rate" : "0.50%"
+          },
+          {
+            "holdingPeriod" : "大于等于30天",
+            "rate" : "0.00%"
+          }
+        ],
+        "sharpeRatio" : -0.17070869235244843
+      },
+      {
         "custodyFee" : "0.05%",
         "dataSource" : "同花顺",
         "establishedDate" : "2021-03-01",
@@ -987,7 +987,7 @@
             "rate" : "0.00%"
           }
         ],
-        "sharpeRatio" : 0.05741207648934148
+        "sharpeRatio" : 0.04101680845077171
       },
       {
         "custodyFee" : "0.20%",
@@ -1021,7 +1021,7 @@
             "rate" : "0.00%"
           }
         ],
-        "sharpeRatio" : 0.2924012855774833
+        "sharpeRatio" : 0.29949640819271306
       },
       {
         "custodyFee" : "0.05%",
@@ -1050,7 +1050,7 @@
             "rate" : "0.00%"
           }
         ],
-        "sharpeRatio" : -1.5280575151136597
+        "sharpeRatio" : -1.554114820481429
       },
       {
         "custodyFee" : "0.20%",
@@ -1084,10 +1084,10 @@
             "rate" : "0.00%"
           }
         ],
-        "sharpeRatio" : -0.005079651233340262
+        "sharpeRatio" : -0.16804904033711265
       }
     ]
   },
   "module" : "wealth",
-  "updatedAt" : "2026-12-28T16:01:04Z"
+  "updatedAt" : "2026-12-29T00:00:07Z"
 }
