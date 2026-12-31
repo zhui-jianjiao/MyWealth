@@ -93,16 +93,6 @@
         "plant" : "fern"
       },
       {
-        "dateKey" : "2026-07-03",
-        "index" : 18,
-        "plant" : "fern"
-      },
-      {
-        "dateKey" : "2026-07-03",
-        "index" : 19,
-        "plant" : "fern"
-      },
-      {
         "dateKey" : "2026-07-04",
         "index" : 0,
         "plant" : "fern"
@@ -221,16 +211,6 @@
         "dateKey" : "2026-07-11",
         "index" : 17,
         "plant" : "bluePineTree"
-      },
-      {
-        "dateKey" : "2026-07-11",
-        "index" : 18,
-        "plant" : "roundTree"
-      },
-      {
-        "dateKey" : "2026-07-11",
-        "index" : 19,
-        "plant" : "flowerBush"
       }
     ],
     "sessions" : [
@@ -358,9 +338,14 @@
         "endDate" : "2026-12-31T13:28:22.014+08:00",
         "id" : "1EE02B4C-3C0D-4734-80F5-67D1FDF91456",
         "startDate" : "2026-12-31T13:28:14.196+08:00"
+      },
+      {
+        "endDate" : "2026-12-31T17:14:15.381+08:00",
+        "id" : "8AECB534-18C8-4CF1-8853-AC837C54D7EF",
+        "startDate" : "2026-12-31T17:14:01.143+08:00"
       }
     ]
   },
   "module" : "learning",
-  "updatedAt" : "2026-12-31T13:28:22.090+08:00"
+  "updatedAt" : "2026-12-31T17:14:15.392+08:00"
 }
